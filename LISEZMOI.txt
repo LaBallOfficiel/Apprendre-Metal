@@ -1,0 +1,8 @@
+Ouvre index.html. Ajoute tes fichiers avec exactement ces noms (majuscules comprises).
+
+img/  : Logo.png, band.jpeg, BlackSabbath.jpg, DeepPurple.jpg, JudasPriest.jpg, IronMaiden.jpg,
+        LinkinPark.jpg, Slipknot.jpg, BFMV.jpg, Metallica.jpg, Death.jpg, Mayhem.jpg, Nightwish.jpg
+Son/  : BlackSabbathParanoid.mp3, SmokeOnTheWater.mp3, BreakingTheLaw.mp3, TheNumberOfTheBeast.mp3,
+        TwoFaced.mp3, Duality.mp3, TearsDontFall.mp3, MasterOfPuppets.mp3, Symbolic.mp3,
+        FreezingMoon.mp3, Nemo.mp3
+video/: vide pour l'instant (la vidéo actuelle vient de YouTube).
